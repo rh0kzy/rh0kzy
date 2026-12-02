@@ -1,22 +1,22 @@
 {
   "username": "rh0kzy",
-  "generated_at": "2026-11-30T19:28:53Z",
+  "generated_at": "2026-12-02T02:59:56Z",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-30"
+    "end": "2026-12-02"
   },
-  "total_contributions": 2980,
-  "active_days": 244,
-  "avg_per_active_day": 12.2,
+  "total_contributions": 3047,
+  "active_days": 246,
+  "avg_per_active_day": 12.4,
   "current_streak": {
-    "length": 85,
+    "length": 87,
     "start": "2026-09-07",
-    "end": "2026-11-30"
+    "end": "2026-12-02"
   },
   "longest_streak": {
-    "length": 85,
+    "length": 87,
     "start": "2026-09-07",
-    "end": "2026-11-30"
+    "end": "2026-12-02"
   },
   "best_day": {
     "date": "2026-11-28",
@@ -73,7 +73,11 @@
     },
     {
       "month": "2026-11",
-      "total": 873
+      "total": 885
+    },
+    {
+      "month": "2026-12",
+      "total": 55
     }
   ],
   "days": [
@@ -1539,7 +1543,15 @@
     },
     {
       "date": "2026-11-30",
-      "count": 125
+      "count": 137
+    },
+    {
+      "date": "2026-12-01",
+      "count": 52
+    },
+    {
+      "date": "2026-12-02",
+      "count": 3
     }
   ]
 }
